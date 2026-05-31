@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jackline Chuwa — Data Scientist | EASTC Graduate</title>
+  <meta name="description" content="Portfolio of Jackline Chuwa, Data Scientist and EASTC Graduate specializing in data analytics, machine learning, and geospatial solutions." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Neural network background -->
+  <canvas id="neuralBg"></canvas>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero section" id="hero">
+    <div class="container">
+      <div class="hero-content">
+        <h1 class="hero-name reveal-up">Jackline Chuwa</h1>
+        <p class="hero-title reveal-up">Data Scientist <span class="accent">|</span> EASTC Graduate</p>
+        <p class="hero-bio reveal-up">
+          Passionate about transforming raw data into actionable insights. 
+          Specializing in machine learning, geospatial analytics, and building 
+          data-driven solutions that solve real-world problems in East Africa and beyond.
+        </p>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <h2 class="section-label reveal-up">About Me</h2>
+      <div class="about-grid">
+        <div class="about-image reveal-up">
+          <div class="profile-frame">
+            <img src="jackline.jpeg" alt="Jackline Chuwa" style="width:100%;height:100%;object-fit:cover;" />
+          </div>
+        </div>
+        <div class="about-text reveal-up">
+          <p>
+            I'm a data scientist with a Bachelor of Data Science from the 
+            <strong>Eastern Africa Statistical Training Centre (EASTC)</strong> in Dar es Salaam, Tanzania. 
+            My work sits at the intersection of statistics, machine learning, and software engineering 
+             building end-to-end data pipelines that drive decision-making.
+          </p>
+          <p>
+            From optimizing poultry supply chains with geospatial intelligence to developing 
+            predictive models for public health, I love tackling challenges that have measurable 
+            impact on communities. When I'm not wrangling data, you'll find me exploring 
+            open-source geospatial tools or contributing to local tech communities.
+          </p>
+          <div class="about-details">
+            <div class="detail-item">
+              <span class="detail-label">Education</span>
+              <span class="detail-value">BSc. Data Science — EASTC</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Location</span>
+              <span class="detail-value">Dar es Salaam, Tanzania</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Focus</span>
+              <span class="detail-value">ML &amp; Geospatial Analytics</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <h2 class="section-label reveal-up">Skills &amp; Tools</h2>
+      <p class="section-sub reveal-up">Technologies I work with daily</p>
+      <div class="skills-grid">
+        <div class="skill-card reveal-up" data-delay="0">
+          <div class="skill-icon python"></div>
+          <h3>Python</h3>
+          <p>Data analysis, automation, and ML pipelines</p>
+        </div>
+        <div class="skill-card reveal-up" data-delay="100">
+          <div class="skill-icon sql"></div>
+          <h3>SQL</h3>
+          <p>Complex queries, optimization, and reporting</p>
+        </div>
+        <div class="skill-card reveal-up" data-delay="200">
+          <div class="skill-icon stats"></div>
+          <h3>Statistics</h3>
+          <p>Hypothesis testing, regression, and inference</p>
+        </div>
+        <div class="skill-card reveal-up" data-delay="300">
+          <div class="skill-icon ml"></div>
+          <h3>Machine Learning</h3>
+          <p>Supervised &amp; unsupervised learning models</p>
+        </div>
+        <div class="skill-card reveal-up" data-delay="400">
+          <div class="skill-icon viz"></div>
+          <h3>Data Visualization</h3>
+          <p>Dashboards, charts, and storytelling</p>
+        </div>
+        <div class="skill-card reveal-up" data-delay="500">
+          <div class="skill-icon dl"></div>
+          <h3>Deep Learning</h3>
+          <p>Neural networks and NLP</p>
+        </div>
+        <div class="skill-card reveal-up" data-delay="600">
+          <div class="skill-icon bigdata"></div>
+          <h3>Big Data</h3>
+          <p>Spark, Hadoop, and large-scale processing</p>
+        </div>
+        <div class="skill-card reveal-up" data-delay="700">
+          <div class="skill-icon pipeline"></div>
+          <h3>Data Pipelines</h3>
+          <p>ETL, workflow automation, and orchestration</p>
+        </div>
+        <div class="skill-card reveal-up" data-delay="800">
+          <div class="skill-icon cloud"></div>
+          <h3>Cloud &amp; Deployment</h3>
+          <p>AWS, Docker, and model deployment</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <h2 class="section-label reveal-up">Projects</h2>
+      <p class="section-sub reveal-up">Data science work I've built</p>
+      <div class="projects-grid">
+        <div class="project-card reveal-up">
+          <div class="project-tags">
+            <span class="tag">Python</span>
+            <span class="tag">Scikit-learn</span>
+            <span class="tag">Flask</span>
+          </div>
+          <h3>Customer Churn Prediction</h3>
+          <p class="project-desc">
+            Built a classification model achieving 92% accuracy for predicting customer churn. 
+            Deployed as a REST API with Flask and integrated with a real-time dashboard.
+          </p>
+
+        </div>
+        <div class="project-card reveal-up">
+          <div class="project-tags">
+            <span class="tag">Time Series</span>
+            <span class="tag">Python</span>
+            <span class="tag">Plotly</span>
+          </div>
+          <h3>Sales Forecasting Dashboard</h3>
+          <p class="project-desc">
+            Interactive forecasting dashboard using Prophet and Plotly Dash. 
+            Handles seasonality, trend decomposition, and what-if scenario analysis.
+          </p>
+
+        </div>
+        <div class="project-card reveal-up">
+          <div class="project-tags">
+            <span class="tag">NLP</span>
+            <span class="tag">BERT</span>
+            <span class="tag">Transformers</span>
+          </div>
+          <h3>Sentiment Analysis Engine</h3>
+          <p class="project-desc">
+            Fine-tuned a BERT model for Swahili-English sentiment analysis on social media data. 
+            Achieved 88% F1 score with a FastAPI deployment.
+          </p>
+
+        </div>
+        <div class="project-card reveal-up">
+          <div class="project-tags">
+            <span class="tag">PostGIS</span>
+            <span class="tag">Python</span>
+            <span class="tag">Folium</span>
+          </div>
+          <h3>Supply Chain Route Optimizer</h3>
+          <p class="project-desc">
+            Geospatial optimization for poultry supply chains using PostGIS spatial queries 
+            and OpenRouteService API. Reduced transport costs by 18%.
+          </p>
+
+        </div>
+        <div class="project-card reveal-up">
+          <div class="project-tags">
+            <span class="tag">Spark</span>
+            <span class="tag">Kafka</span>
+            <span class="tag">Streaming</span>
+          </div>
+          <h3>Real-time IoT Data Pipeline</h3>
+          <p class="project-desc">
+            End-to-end streaming pipeline with Kafka ingestion, Spark Structured Streaming 
+            processing, and Cassandra storage for IoT sensor data.
+          </p>
+
+        </div>
+        <div class="project-card reveal-up">
+          <div class="project-tags">
+            <span class="tag">Python</span>
+            <span class="tag">Collaborative Filtering</span>
+            <span class="tag">FastAPI</span>
+          </div>
+          <h3>E-commerce Recommendation Engine</h3>
+          <p class="project-desc">
+            Built a hybrid recommendation system combining collaborative filtering and content-based 
+            approaches. Serves 10k+ personalized suggestions daily via FastAPI.
+          </p>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <form class="contact-form reveal-up" id="contactForm">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-submit">
+            <span class="btn-text">Send Message</span>
+            <span class="btn-loading" style="display:none;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10" stroke-dasharray="31.4 31.4" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="0 12 12" to="360 12 12" dur="1s" repeatCount="indefinite"/></circle></svg>
+              Sending...
+            </span>
+          </button>
+          <div class="form-status" id="formStatus"></div>
+        </form>
+        <div class="contact-info reveal-up" style="text-align:right; padding-top:48px">
+          <h2 class="section-label" style="text-align:right">Get In Touch</h2>
+          <p class="section-sub" style="text-align:right; margin-left:auto; margin-bottom:24px;">Have a project or opportunity? Let's talk.</p>
+          <div class="contact-item" style="justify-content:flex-end">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <span>jacklinechuwa@gmail.com</span>
+          </div>
+          <div class="contact-item" style="justify-content:flex-end">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Dar es Salaam, Tanzania</span>
+          </div>
+          <div class="contact-item" style="justify-content:flex-end">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            <span>github.com/jacklinechuwa</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Jackline Chuwa. Built with purpose.</p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
